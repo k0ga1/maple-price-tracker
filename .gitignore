@@ -1,0 +1,14 @@
+# API key / local config
+.env
+config.local.*
+
+# Data downloaded from the Cozy Markets API (never published)
+data/
+*.json
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.pyc
+.venv/
